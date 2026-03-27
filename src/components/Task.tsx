@@ -1,4 +1,3 @@
-import React from 'react';
 import { View, Text, StyleSheet, TouchableOpacity } from 'react-native';
 import { Feather, AntDesign } from '@expo/vector-icons';
 
@@ -14,7 +13,7 @@ const Task: React.FC<TaskProps> = ({ text, updateMode, deleteToDo }) => {
       <Text style={styles.text}>{text}</Text>
       <View style={styles.icons}>
         <TouchableOpacity onPress={updateMode}>
-          <Feather name="edit" size={20} color="#fff" style={styles.icon} />
+          <Feather name="edit" size={20} color="#713838" style={styles.icon} />
         </TouchableOpacity>
         <TouchableOpacity onPress={deleteToDo}>
           <AntDesign name="delete" size={20} color="#fff" style={styles.icon} />
@@ -28,7 +27,7 @@ const styles = StyleSheet.create({
   todo: {
     backgroundColor: '#000',
     paddingVertical: 24,
-    paddingHorizontal: 32, // Adjusted from rem
+    paddingHorizontal: 32, 
     borderRadius: 5,
     marginTop: 16,
     flexDirection: 'row',
